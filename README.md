@@ -2,10 +2,6 @@
 
 Interactive Excel dashboard analyzing sales and profit, 2021–2024.
 
-![Sales and Profit Dashboard](Sales%20and%20Profit%20Dashboard.png)
-
-[View full-size dashboard](Sales%20and%20Profit%20Dashboard.png) | [Download the Excel file](Sales%20and%20Profit%20Data.xlsx)
-
 ## Business question
 How do sales and profit vary, and which products lose money?
 
